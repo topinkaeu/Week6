@@ -1,0 +1,120 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #c7c7c7; /* Light grey background to make card pop */
+}
+
+/* Card Container */
+.login-card {
+    width: 380px;
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Gradient Header */
+.header {
+    background: linear-gradient(to right, #ff5f6d, #4facfe);
+    padding: 40px 0;
+    color: white;
+}
+
+.header h2 {
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+/* Form Styling */
+.form-content {
+    padding: 40px 30px;
+}
+
+input {
+    width: 100%;
+    padding: 15px 25px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 30px;
+    font-size: 1rem;
+    outline: none;
+    transition: border 0.3s;
+}
+
+input:focus {
+    border-color: #4facfe;
+}
+
+/* Gradient Button */
+.login-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(to right, #ff5f6d, #4facfe);
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: opacity 0.3s;
+    margin-top: 10px;
+}
+
+.login-btn:hover {
+    opacity: 0.9;
+}
+.login-btn {
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Add this to the base button */
+}
+
+.login-btn:hover {
+    transform: translateY(-3px); /* Lifts the button up */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); /* Adds a shadow underneath */
+    cursor: pointer;
+}
+
+/* Bottom Text */
+.signup-text {
+    margin-top: 25px;
+    font-size: 0.95rem;
+    color: #333;
+}
+
+.signup-text a {
+    color: #4facfe;
+    text-decoration: underline;
+    font-weight: 500;
+}
+
+* { box-sizing: border-box; font-family: 'Segoe UI', sans-serif; margin: 0; padding: 0; }
+body { background: #f4f7f6; display: flex; flex-direction: column; align-items: center; padding: 40px; }
+
+.card { background: #fff; padding: 30px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); margin-bottom: 20px; width: 450px; }
+.login-card { text-align: center; margin-top: 50px; }
+
+.input-group { margin-bottom: 15px; text-align: left; }
+.input-group label { display: block; margin-bottom: 5px; color: #666; font-size: 14px; }
+input { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; outline: none; }
+
+.btn { width: 100%; padding: 12px; border: none; border-radius: 8px; color: white; cursor: pointer; font-weight: bold; transition: 0.3s; }
+.btn-primary { background: #4a00ff; }
+.btn-clear { background: #ff00ff; }
+.btn-logout { background: #ff5e62; width: auto; position: absolute; right: 20px; top: 20px; }
+.btn-delete { background: #ff5e62; padding: 5px 10px; font-size: 12px; }
+.btn:hover { opacity: 0.8; transform: translateY(-2px); }
+
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th, td { text-align: left; padding: 12px; border-bottom: 1px solid #eee; font-size: 14px; }
+.welcome-text { color: #2ecc71; font-weight: bold; margin-bottom: 20px; }
+.warning { font-size: 12px; color: orange; margin-bottom: 10px; }
